@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad R. Rezaei</title>
+  <meta name="description" content="Mohammad R. Rezaei, Ph.D. Lead ML Scientist at Upwork. Research on foundation models, agentic AI, and LLM post-training and evaluation.">
+  <meta name="author" content="Mohammad R. Rezaei">
+  <meta property="og:title" content="Mohammad R. Rezaei">
+  <meta property="og:description" content="Foundation models · Agentic AI · LLM post-training & evaluation">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/profile.webp">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Set theme before first paint to avoid a flash.
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav class="nav">
+  <div class="container">
+    <a class="brand" href="#about"><b>Mohammad R.</b> <span>Rezaei</span></a>
+    <div class="nav-links" id="navLinks">
+      <div class="links-wrap">
+        <a href="#about">about</a>
+        <a href="#research">research</a>
+        <a href="#news">news</a>
+        <a href="#publications">publications</a>
+        <a href="#experience">experience</a>
+        <a href="#awards">awards</a>
+      </div>
+      <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="hero">
+  <h1><b>Mohammad R.</b> <span>Rezaei</span></h1>
+  <p class="subtitle">Lead ML Scientist @ Upwork &nbsp;·&nbsp; Ph.D., University of Toronto</p>
+
+  <div class="profile">
+    <!-- Replace assets/img/profile.webp with a headshot if you prefer (square works best). -->
+    <img src="assets/img/profile.webp" alt="Mohammad R. Rezaei" width="230" height="230">
+    <div class="loc">Toronto, Canada</div>
+  </div>
+
+  <div class="bio">
+    <p>
+      I am a Lead Machine Learning Scientist at <a href="https://www.upwork.com" target="_blank" rel="noopener">Upwork</a>,
+      where I lead research on <b>agentic evaluation</b>: when can an AI agent be trusted with real, paid work,
+      and how do we measure it? My research sits where <b>foundation models</b>, <b>agentic AI</b>,
+      and <b>LLM post-training</b> meet, and I care about taking methods from a research question
+      all the way to a system that runs in production.
+    </p>
+    <p>
+      Before Upwork, I was a postdoctoral researcher with
+      <a href="https://www.cs.toronto.edu/~rahulgk/" target="_blank" rel="noopener">Rahul G. Krishnan</a> at the <a href="https://www.utoronto.ca" target="_blank" rel="noopener">University of Toronto</a>
+      and the <a href="https://vectorinstitute.ai" target="_blank" rel="noopener">Vector Institute</a>, working on
+      time-series and tabular foundation models, fast generative modeling, multi-agent LLM systems, and self-tuning agents.
+      In parallel I built production multi-agent LLM pipelines at Procore (1M+ documents/day) and
+      domain-specific LLMs and multi-agent RAG at Munich Re. I received my Ph.D. in Biomedical Engineering
+      from the University of Toronto and was a visiting researcher at Harvard Medical School.
+      Since 2023, I have also collaborated closely with the <a href="https://vertaix.princeton.edu/" target="_blank" rel="noopener">Vertaix lab</a> at Princeton University.
+    </p>
+    <p>
+      I have 30+ publications and preprints across EMNLP, TMLR, Neural Computation, and other venues.
+      Feel free to reach out by email: m.reza.rezaei72 [at] gmail [dot] com.
+    </p>
+  </div>
+
+  <div class="socials">
+    <span class="email-text" title="Email">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+      m.reza.rezaei72 [at] gmail [dot] com
+    </span>
+    <a href="https://scholar.google.com/citations?hl=en&amp;user=EWjVh7wAAAAJ" target="_blank" rel="noopener" title="Google Scholar">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+      Google Scholar
+    </a>
+    <a href="https://github.com/MrRezaeiUofT" target="_blank" rel="noopener" title="GitHub">
+      <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      GitHub
+    </a>
+    <a href="https://huggingface.co/rezapop" target="_blank" rel="noopener" title="Hugging Face">
+      <span aria-hidden="true">🤗</span> Hugging Face
+    </a>
+    <!-- Add LinkedIn / X here, e.g.:
+    <a href="https://www.linkedin.com/in/YOUR-ID" target="_blank" rel="noopener">LinkedIn</a>
+    -->
+  </div>
+</section>
+
+<!-- ================= RESEARCH FOCUS ================= -->
+<section id="research">
+  <h2>Research focus</h2>
+  <div class="focus">
+    <div class="card">
+      <div class="emoji">🤖</div>
+      <h3>Agentic AI &amp; Agent Evaluation</h3>
+      <p>Multi-agent, self-correcting, and self-tuning LLM agents, agentic RAG over knowledge graphs, and benchmarks built from real, paid work that measure when agents can be trusted.</p>
+      <div class="chips">
+        <a class="chip" href="#pub-payworthy">PAYWORTHY</a>
+        <span class="chip">SWE-Frail</span>
+        <a class="chip" href="#pub-maricl">MARICL</a>
+        <a class="chip" href="#pub-amgrag">AMG-RAG</a>
+        <a class="chip" href="#pub-vendirag">Vendi-RAG</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="emoji">🎯</div>
+      <h3>LLM Post-Training</h3>
+      <p>Label-free preference learning from multi-agent debate, continual training from unlabeled streams, and robustness evaluation that tells you which data to train on.</p>
+      <div class="chips">
+        <a class="chip" href="#pub-abcd">AbCD</a>
+        <a class="chip" href="#pub-olga">OLGA</a>
+        <a class="chip" href="#pub-ccd">Causal Difficulty</a>
+        <span class="chip">PEFT domain LLMs</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="emoji">🧱</div>
+      <h3>Foundation &amp; Generative Models</h3>
+      <p>Models pretrained across many datasets for irregular time series and tabular data, in-context learning, and generative samplers that need 10&times; fewer steps.</p>
+      <div class="chips">
+        <a class="chip" href="#pub-surf">SurF</a>
+        <a class="chip" href="#pub-credencepfn">CredencePFN</a>
+        <a class="chip" href="#pub-idff">IDFF</a>
+        <a class="chip" href="#pub-alternators">Alternators</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEWS ================= -->
+<section id="news">
+  <h2>News</h2>
+  <table class="news">
+    <tr><td class="date">Nov 2026</td><td>Four new preprints from Upwork on agent evaluation and label-free post-training:
+      <a href="#pub-payworthy">PAYWORTHY</a>, <a href="#pub-ccd">Conditional Causal Difficulty</a>,
+      <a href="#pub-abcd">AbCD</a>, and <a href="#pub-olga">OLGA</a>.</td></tr>
+    <tr><td class="date">Nov 2026</td><td>Released the <a href="https://huggingface.co/datasets/Upwork-AIML/GlassGSM" target="_blank" rel="noopener">GlassGSM</a> and
+      <a href="https://huggingface.co/datasets/Upwork-AIML/GlassMATH" target="_blank" rel="noopener">GlassMATH</a> LLM robustness benchmarks on Hugging Face.</td></tr>
+    <tr><td class="date">2026</td><td><a href="#pub-vendirag">Vendi-RAG</a> accepted at <b>EMNLP 2026</b> (Findings).</td></tr>
+    <tr><td class="date">2026</td><td><a href="#pub-idff">Implicit Dynamical Flow Fusion (IDFF)</a> accepted at <b>TMLR</b>.</td></tr>
+    <tr><td class="date">Jun 2026</td><td>Joined <b>Upwork</b> as Lead ML Engineer/Scientist, leading agentic evaluation &amp; benchmarking research.</td></tr>
+    <tr><td class="date">2025</td><td><a href="#pub-amgrag">AMG-RAG</a> published at <b>EMNLP 2025</b> (Findings).</td></tr>
+    <tr><td class="date">May 2025</td><td>Started as a postdoctoral researcher at the University of Toronto &amp; Vector Institute.</td></tr>
+    <tr><td class="date">2025</td><td>Completed my Ph.D. in Biomedical Engineering at the University of Toronto.</td></tr>
+  </table>
+</section>
+
+<!-- ================= PUBLICATIONS ================= -->
+<section id="publications">
+  <h2>Selected publications
+    <small><a href="https://scholar.google.com/citations?hl=en&amp;user=EWjVh7wAAAAJ" target="_blank" rel="noopener">full list on Google Scholar →</a></small>
+  </h2>
+
+  <div class="filters" role="tablist">
+    <button class="on" data-filter="all">All</button>
+    <button data-filter="agentic">Agentic AI</button>
+    <button data-filter="posttrain">LLM post-training &amp; evaluation</button>
+    <button data-filter="foundation">Foundation &amp; generative models</button>
+  </div>
+
+  <div id="pubList">
+
+  <article class="pub" id="pub-payworthy" data-tags="agentic posttrain">
+    <div class="thumb"><span class="badge review">Under review</span>
+      <a href="https://arxiv.org/abs/2611.05759" target="_blank" rel="noopener"><img src="assets/img/pubs/payworthy.webp" alt="PAYWORTHY overview" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2611.05759" target="_blank" rel="noopener">PAYWORTHY: Can LLMs Predict Which Freelance Jobs an AI Agent Will Complete?</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Dingxian Wang, Brett Levert, Celeste Fejzo, Andrew Rabinovich, Zhao Chen</div>
+      <div class="venue">ACL 2027 (under review) · arXiv 2026</div>
+      <p class="tldr">A benchmark of 1,494 real freelance jobs (from 18.8M postings) where a tool-using agent attempts each job and an LLM judge acts as the client. Eighteen frontier LLMs predict which jobs the agent will complete only when told its limits (AUC 0.66–0.86 vs. near random).</p>
+      <div class="links"><a href="https://arxiv.org/abs/2611.05759" target="_blank" rel="noopener">arXiv</a></div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-ccd" data-tags="posttrain">
+    <div class="thumb"><span class="badge preprint">Preprint</span>
+      <a href="https://arxiv.org/abs/2611.02065" target="_blank" rel="noopener"><img src="assets/img/pubs/ccd.webp" alt="Conditional causal difficulty results" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2611.02065" target="_blank" rel="noopener">Fragility Is Not Reducible to Hardness: Conditional Causal Difficulty for LLMs</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Dingxian Wang, Nikhil Verma, Sajjad Pakdamansavoji, Andrew Rabinovich, Zhao Chen</div>
+      <div class="venue">arXiv preprint, 2026</div>
+      <p class="tldr">Frames LLM fragility as the causal effect of meaning-preserving rewrites. The new benchmarks expose 12&times; more fragility (3.7% → 44.9%) than existing tests, and a learned predictor doubles recall of fragile items at a 5% curation budget.</p>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2611.02065" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://huggingface.co/Upwork-AIML/Conditional_Causal_Difficulty_for_LLMs" target="_blank" rel="noopener">Code</a>
+        <a href="https://huggingface.co/datasets/Upwork-AIML/GlassGSM" target="_blank" rel="noopener">GlassGSM</a>
+        <a href="https://huggingface.co/datasets/Upwork-AIML/GlassMATH" target="_blank" rel="noopener">GlassMATH</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-abcd" data-tags="posttrain agentic">
+    <div class="thumb"><span class="badge preprint">Preprint</span>
+      <a href="https://arxiv.org/abs/2611.09568" target="_blank" rel="noopener"><img src="assets/img/pubs/abcd.webp" alt="Alignment by Confident Debate pipeline" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2611.09568" target="_blank" rel="noopener">Alignment by Confident Debate: Preference Learning from Multi-Agent Debate</a>
+      <div class="authors">Nikhil Verma, Dingxian Wang, <span class="me">Mohammad R. Rezaei</span>, Andrew Rabinovich, Zhao Chen</div>
+      <div class="venue">arXiv preprint, 2026</div>
+      <p class="tldr">Turns multi-agent debate traces into preference data with no gold labels or reward model. Preference training beats SFT, debate, and ensembling across five model families (1B–8B), by up to +21.5 pp.</p>
+      <div class="links"><a href="https://arxiv.org/abs/2611.09568" target="_blank" rel="noopener">arXiv</a></div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-olga" data-tags="posttrain">
+    <div class="thumb"><span class="badge preprint">Preprint</span>
+      <a href="https://arxiv.org/abs/2611.03496" target="_blank" rel="noopener"><img src="assets/img/pubs/olga.webp" alt="OLGA overview" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2611.03496" target="_blank" rel="noopener">Online Label-Free Gradient Matching for Continual Language Model Training</a>
+      <div class="authors">Sajjad Pakdamansavoji, <span class="me">Mohammad R. Rezaei</span>, Ilija Subasic, Pedro Garzon, Radu Paradovschi, Zhao Chen</div>
+      <div class="venue">arXiv preprint, 2026</div>
+      <p class="tldr">Distills unlabeled data streams into small synthetic training sets by gradient matching against the model's own predictions: +10 pp accuracy from five examples, +6.6 pp stream-AUC, and 30% lower runtime.</p>
+      <div class="links"><a href="https://arxiv.org/abs/2611.03496" target="_blank" rel="noopener">arXiv</a></div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-maricl" data-tags="agentic">
+    <div class="thumb"><span class="badge review">Under review</span>
+      <a href="https://arxiv.org/abs/2605.22897" target="_blank" rel="noopener"><img src="assets/img/pubs/maricl.webp" alt="MARICL agents correcting a base model" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2605.22897" target="_blank" rel="noopener">From Residuals to Reasons: LLM-Guided Mechanism Inference from Tabular Data</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Rahul G. Krishnan</div>
+      <div class="venue">ACL 2027 (under review)</div>
+      <p class="tldr">MARICL: LLM agents read a model's largest errors, hypothesize what is missing, and write executable, human-readable corrections refined by textual-gradient optimization. Improves the base model on all 9 benchmarks.</p>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2605.22897" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://github.com/MrRezaeiUofT/Multi_Agent_Residual_In_Context_Learning" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-amgrag" data-tags="agentic">
+    <div class="thumb"><span class="badge">EMNLP 2025</span>
+      <a href="https://arxiv.org/abs/2502.13010" target="_blank" rel="noopener"><img src="assets/img/pubs/amgrag.webp" alt="AMG-RAG pipeline" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2502.13010" target="_blank" rel="noopener">Agentic Knowledge Graphs Enhance Medical Question Answering with LLMs</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Reza Saadati Fard, Jayson L. Parker, Rahul G. Krishnan, Milad Lankarany</div>
+      <div class="venue">EMNLP 2025 (Findings)</div>
+      <p class="tldr">AMG-RAG: agents build and continuously update medical knowledge graphs and retrieve live evidence (PubMed, WikiSearch). Reaches 74.1% F1 on MedQA, beating models 10–100&times; larger.</p>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2502.13010" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://github.com/MrRezaeiUofT/AMG-RAG" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-vendirag" data-tags="agentic">
+    <div class="thumb"><span class="badge">EMNLP 2026</span>
+      <a href="https://arxiv.org/abs/2502.11228" target="_blank" rel="noopener"><img src="assets/img/pubs/vendirag.webp" alt="Vendi-RAG schema" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2502.11228" target="_blank" rel="noopener">Vendi-RAG: Adaptively Trading-Off Diversity and Quality in RAG</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Adji Bousso Dieng</div>
+      <div class="venue">EMNLP 2026 (Findings)</div>
+      <p class="tldr">Iteratively balances retrieval diversity and answer quality using the Vendi Score and an LLM judge. Improves multi-hop QA accuracy by up to +4.2% over the strongest adaptive RAG baseline across GPT-3.5, GPT-4, and GPT-4o-mini.</p>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2502.11228" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://github.com/vertaix/Vendi-RAG" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-surf" data-tags="foundation">
+    <div class="thumb"><span class="badge review">Under review</span>
+      <a href="https://arxiv.org/abs/2605.14069" target="_blank" rel="noopener"><img src="assets/img/pubs/surf.webp" alt="SurF point-process illustration" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2605.14069" target="_blank" rel="noopener">SurF: A Generative Model for Multivariate Irregular Time Series Forecasting</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Tejas Balaji, Rahul G. Krishnan</div>
+      <div class="venue">ICLR 2027 (under review)</div>
+      <p class="tldr">A generative model pretrained across heterogeneous irregular time-series datasets. Beats all autoregressive baselines on 5 of 6 unseen datasets and has the best time RMSE on 3 of 6 benchmarks.</p>
+      <div class="links"><a href="https://arxiv.org/abs/2605.14069" target="_blank" rel="noopener">arXiv</a></div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-credencepfn" data-tags="foundation">
+    <div class="thumb"><span class="badge review">Under review</span>
+      <div class="tile"><div>CredencePFN<small>tabular in-context learning<br>+ knowledge graphs</small></div></div></div>
+    <div>
+      <span class="title">CredencePFN: In-Context Prediction That Learns When to Trust a Knowledge Graph</span>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span></div>
+      <div class="venue">AISTATS 2027 (under review)</div>
+      <p class="tldr">An in-context tabular predictor that learns how much to rely on prior knowledge from a knowledge graph. Beats leading tabular foundation models (TabPFN v2, TabICLv2) in all six clinical cohorts tested (+6.3% AUROC).</p>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-idff" data-tags="foundation">
+    <div class="thumb"><span class="badge journal">TMLR 2026</span>
+      <a href="https://openreview.net/forum?id=RWnohJJKbq" target="_blank" rel="noopener"><img src="assets/img/pubs/idff.webp" alt="IDFF generated samples" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://openreview.net/forum?id=RWnohJJKbq" target="_blank" rel="noopener">Implicit Dynamical Flow Fusion (IDFF) for Generative Modeling</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Milos R. Popovic, Milad Lankarany, Rahul G. Krishnan</div>
+      <div class="venue">Transactions on Machine Learning Research (TMLR), 2026</div>
+      <p class="tldr">Matches the quality of 100+-step flow-matching samplers in only 10 steps (FID 2.78 on CIFAR-10), a 10&times; cut in sampling cost with no extra networks.</p>
+      <div class="links">
+        <a href="https://openreview.net/forum?id=RWnohJJKbq" target="_blank" rel="noopener">OpenReview</a>
+        <a href="https://arxiv.org/abs/2409.14599" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://github.com/MrRezaeiUofT/Implicit_Dynamical_Flow_Fusion_for_Genereative_Modeling" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-alternators" data-tags="foundation">
+    <div class="thumb"><span class="badge journal">TMLR 2025</span>
+      <a href="https://arxiv.org/abs/2405.11848" target="_blank" rel="noopener"><img src="assets/img/pubs/alternators.webp" alt="Alternator diagram" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2405.11848" target="_blank" rel="noopener">Alternators for Sequence Modeling</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Adji Bousso Dieng</div>
+      <div class="venue">Transactions on Machine Learning Research (TMLR), 2025</div>
+      <p class="tldr">A family of non-Markovian generative models for sequences in which two networks alternate between observation and feature space. Alternators forecast, impute, and sample trajectories for chaotic systems, neural recordings, and climate data.</p>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2405.11848" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://github.com/vertaix/Alternators" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="pub" id="pub-atrag" data-tags="agentic">
+    <div class="thumb"><span class="badge preprint">Preprint</span>
+      <a href="https://arxiv.org/abs/2410.12886" target="_blank" rel="noopener"><img src="assets/img/pubs/atrag.webp" alt="AT-RAG performance vs. time" loading="lazy"></a></div>
+    <div>
+      <a class="title" href="https://arxiv.org/abs/2410.12886" target="_blank" rel="noopener">AT-RAG: An Adaptive RAG Model with Topic Filtering and Iterative Reasoning</a>
+      <div class="authors"><span class="me">Mohammad R. Rezaei</span>, Maziar Hafezi, Amit Satpathy, Lovell Hodge, Ebrahim Pourjafari</div>
+      <div class="venue">arXiv preprint, 2024</div>
+      <p class="tldr">A multi-step RAG model that assigns topics to queries for faster, more precise retrieval and reasons iteratively over multi-hop questions, improving correctness and completeness on multi-hop and medical QA.</p>
+      <div class="links">
+        <a href="https://arxiv.org/abs/2410.12886" target="_blank" rel="noopener">arXiv</a>
+        <a href="https://github.com/MrRezaeiUofT/AT-RAG" target="_blank" rel="noopener">Code</a>
+      </div>
+    </div>
+  </article>
+
+  </div>
+
+  <div class="earlier">
+    <h3>Earlier work: neural decoding &amp; healthcare ML</h3>
+    <ol>
+      <li><span class="me">Rezaei, M.R.</span>, et al. Reverse Survival Model (RSM): Explaining Predictions of Deep Survival Models. <i>Applied Intelligence</i>, 2023. <a href="https://arxiv.org/abs/2210.15674" target="_blank" rel="noopener">[link]</a></li>
+      <li><span class="me">Rezaei, M.R.</span>, et al. Direct Discriminative Decoder Models for High-Dimensional Neural Data. <i>Neural Computation</i>, 2022. <b>(Cover paper)</b> <a href="https://direct.mit.edu/neco/article/34/5/1100/110044" target="_blank" rel="noopener">[link]</a></li>
+      <li><span class="me">Rezaei, M.R.</span>, et al. Real-Time Point Process Filter for Multidimensional Decoding Problems. <i>Journal of Neuroscience Methods</i>, 2020. <a href="https://doi.org/10.1016/j.jneumeth.2020.109006" target="_blank" rel="noopener">[link]</a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <h2>Experience</h2>
+  <ul class="timeline">
+    <li class="current">
+      <div class="head"><h3>Lead ML Engineer/Scientist, Agentic Evaluation &amp; Benchmarking</h3><span class="when">Jun 2026 – Present</span></div>
+      <div class="org">Upwork Inc.</div>
+      <ul>
+        <li>Lead research on when AI agents can be trusted with real, paid work, from problem framing to open-source release; four preprints in six months.</li>
+        <li>Built PAYWORTHY (1,494 real freelance jobs, 18 frontier LLMs as forecasters) and SWE-Frail (real software jobs graded against client acceptance criteria, with requirement-level scoring that needs 5&times; fewer agent runs).</li>
+        <li>Label-free post-training (AbCD) and continual LM training (OLGA).</li>
+      </ul>
+    </li>
+    <li>
+      <div class="head"><h3>Postdoctoral Researcher, Foundation Models, Generative &amp; Agentic AI</h3><span class="when">May 2025 – Jun 2026</span></div>
+      <div class="org">University of Toronto &amp; Vector Institute · with <a href="https://www.cs.toronto.edu/~rahulgk/" target="_blank" rel="noopener">Rahul G. Krishnan</a></div>
+      <ul>
+        <li>Led SurF (time-series foundation model), IDFF (10&times; faster flow-matching sampling), MARICL (self-correcting multi-agent system), and AMG-RAG (agentic graph RAG).</li>
+      </ul>
+    </li>
+    <li>
+      <div class="head"><h3>Machine Learning Engineer II, Generative AI</h3><span class="when">Jun 2025 – Jun 2026</span></div>
+      <div class="org">Procore, Toronto</div>
+      <ul>
+        <li>Architected multi-agent LLM systems for multilingual, multimodal document management; production pipelines processing 1M+ documents/day at &gt;99% uptime.</li>
+      </ul>
+    </li>
+    <li>
+      <div class="head"><h3>Machine Learning Engineer, Generative AI</h3><span class="when">May 2024 – Feb 2025</span></div>
+      <div class="org">ISG Search Inc., Munich Re, Toronto</div>
+      <ul>
+        <li>Domain-specific LLMs via PEFT (+35% accuracy) and multi-agent RAG for document understanding (60% faster inference), scaled to 100K+ documents/day.</li>
+      </ul>
+    </li>
+    <li>
+      <div class="head"><h3>Visiting Researcher, Neural Generative Models</h3><span class="when">Dec 2022 – Jun 2023</span></div>
+      <div class="org">Harvard Medical School, Boston</div>
+      <ul>
+        <li>Integrated LLMs with state-space models for neural-speech decoding and adaptive brain–computer interfaces.</li>
+      </ul>
+    </li>
+    <li>
+      <div class="head"><h3>Machine Learning Engineer, Healthcare AI</h3><span class="when">Jan 2021 – Dec 2022</span></div>
+      <div class="org">Ortho BioMed Inc., Toronto</div>
+    </li>
+    <li>
+      <div class="head"><h3>Machine Learning Intern, E-Commerce AI</h3><span class="when">Jul 2021 – Jun 2022</span></div>
+      <div class="org">iHerb Inc., Remote</div>
+    </li>
+  </ul>
+</section>
+
+<!-- ================= EDUCATION + SERVICE ================= -->
+<section id="education">
+  <div class="two-col">
+    <div>
+      <h2>Education</h2>
+      <ul class="plain">
+        <li><b>Ph.D., Biomedical Engineering</b> · 2020 – 2025<br>University of Toronto<br>
+          <span class="muted">Generative frameworks, state-space modeling, Bayesian inference</span></li>
+        <li><b>M.S., Electrical &amp; Computer Engineering</b> · 2016 – 2019<br>Isfahan University of Technology</li>
+        <li><b>B.S., Electrical &amp; Computer Engineering</b> · 2012 – 2016<br>Isfahan University of Technology</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Service &amp; more</h2>
+      <ul class="plain">
+        <li><b>Reviewer</b><br><span class="muted">NeurIPS, ICLR, ICML, AISTATS; Nature Communications, Scientific Reports, npj Digital Medicine</span></li>
+        <li><b>Patent</b><br><span class="muted">Identification of Organ Donors for Transplantation among Potential Donors. U.S. Patent App. 18/721,680.</span>
+          <a href="https://patents.google.com/patent/US20250069722A1/en" target="_blank" rel="noopener">[link]</a></li>
+        <li><b>Open source</b><br><span class="muted">
+          <a href="https://github.com/MrRezaeiUofT" target="_blank" rel="noopener">github.com/MrRezaeiUofT</a></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AWARDS ================= -->
+<section id="awards">
+  <h2>Awards &amp; fellowships</h2>
+  <table class="news">
+    <tr><td class="date">2025 – 2026</td><td><b>Vector Research Grant</b>, Vector Institute</td></tr>
+    <tr><td class="date">2023</td><td><b>Mitacs Globalink Research Award Abroad</b>, Mitacs</td></tr>
+    <tr><td class="date">2021 – 2025</td><td><b>UHN &amp; University of Toronto Ph.D. Fellowship</b></td></tr>
+  </table>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <h2>Technical skills</h2>
+  <dl class="skills">
+    <dt>Post-training</dt><dd>SFT, LoRA/QLoRA, RAFT, DPO, RLHF, preference learning from multi-agent debate, continual learning, context distillation</dd>
+    <dt>Agentic AI</dt><dd>Multi-agent orchestration, tool-using agents (browser, code execution), self-correcting agents, agentic &amp; graph RAG, LangGraph, LangChain, LlamaIndex</dd>
+    <dt>Foundation models</dt><dd>Time-series &amp; tabular foundation models, in-context learning, synthetic &amp; multi-dataset pretraining</dd>
+    <dt>Evaluation</dt><dd>Benchmark design, LLM-as-judge, human validation studies, robustness &amp; fragility testing, causal inference</dd>
+    <dt>Generative modeling</dt><dd>Diffusion, flow matching, VAEs, normalizing flows, transformers, state-space models, Bayesian inference</dd>
+    <dt>Stack</dt><dd>Python, C++, SQL, PyTorch, JAX, Hugging Face, Megatron-LM, NeMo, TensorRT-LLM, Ray, AWS, GCP, Databricks, MLflow, W&amp;B</dd>
+  </dl>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year">2026</span> Mohammad R. Rezaei · Last updated December 2026
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
