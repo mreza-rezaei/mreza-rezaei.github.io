@@ -224,6 +224,8 @@ footer { margin-top: 48px; padding: 22px 0 36px; border-top: 1px solid var(--bor
   .profile { float: none; width: 170px; margin: 0 auto 20px; }
   .pub { grid-template-columns: 1fr; gap: 14px; }
   .pub .thumb { max-width: 340px; }
+}
+@media (max-width: 860px) {
   .menu-toggle { display: grid; }
   .nav-links .links-wrap {
     display: none; position: absolute; top: 56px; left: 0; right: 0; flex-direction: column;
@@ -231,6 +233,9 @@ footer { margin-top: 48px; padding: 22px 0 36px; border-top: 1px solid var(--bor
   }
   .nav-links.open .links-wrap { display: flex; }
   .nav-links .links-wrap a { width: 100%; }
+}
+@media (max-width: 380px) {
+  .brand { font-size: .88rem; }
 }
 .links-wrap { display: flex; gap: 4px; }
 
